@@ -240,6 +240,12 @@
      "w": "支持",
      "t": "TrendForce 11-25：中国云厂自 4Q26 中旬起以 GPU 短缺为由（叠加库存偏高）削减 2027 企业级 SSD 采购，幅度超过北美云厂的新增订单；4Q26 上旬起也调降长约外的服务器 DRAM 需求。拿不到算力卡，配套存储订单随之推迟，说明中国 AI 链当前的约束在算力供给这道门，而非预算。证伪线（境外代工恢复且国内稼动率回落；或长鑫 HBM 放量而昇腾不跟）未触发，状态与概率不改。",
      "src": "https://www.trendforce.com/presscenter/news/20261125-13321.html"
+    },
+    {
+     "d": "2026-12-14",
+     "w": "支持",
+     "t": "BIS 12-11 临时规则（2026-25447，12-15 刊登生效）对背面供电（BSPD）专用 EDA 软件和开发/生产技术（含工艺配方）实施全球许可、逐案审查，无制程节点门槛；工艺设备与成品芯片不在内。美方把 BSPD 视为绕开 EUV 的路径并提前封堵，对国内先进代工这道门是弱支持。设备端（中微、北方华创）不受新管制，证伪线未触发，状态与概率不改。",
+     "src": "https://www.federalregister.gov/public-inspection/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
     }
    ],
    "since": "2026-10-22",
