@@ -229,5 +229,10 @@ if __name__ == '__main__':
     sys.path.insert(0, os.path.join(R0, 'hdd'))
     from content import CHANGELOG as _HDD_CL
     CL['hdd'] = _HDD_CL
+    # 功率半导体（2026-12-16 起 5 页）同样不走 load()：正文在 power/content.py（power/build.py 生成页面）
+    _ps = importlib.util.spec_from_file_location('power_content_cl', os.path.join(R0, 'power', 'content.py'))
+    _pm = importlib.util.module_from_spec(_ps)
+    _ps.loader.exec_module(_pm)
+    CL['power'] = _pm.CHANGELOG
     if CL:   # 更新记录页：各链的版本说明、逐版记录、旧网址去处
         open(os.path.join(R0, 'changelog.html'), 'w', encoding='utf-8').write(page_v4.changelog_page(CL))
