@@ -13,6 +13,8 @@ python3 cu/build.py      # 大宗商品系列：铜（回测数据由 cu/backtes
 python3 tpl/page.py      # 三页同一模板（结论层 + 底稿 13 步），见 SOP 页面规范；pcb.html 用 tpl/page_v2.py 行业版。pcb_v1.html / pcb_v1.js / data/pcb_v1.json 是 v1 冻结存档，构建不重写
 python3 ledger/build.py  # 全局判断总账：data/ledger.json → ledger.html + ledger_ids.js；检查每条都对得上研究页条目（不过就停）
 python3 hdd/build.py     # HDD 5 页（hdd/content.py 正文 + hdd/sources.py 来源 + hdd_data/*.json 季度数），2026-10-30 起
+python3 power/model.py   # 功率半导体：模型 → power_data/model_out.json（输入写在 model.py，不联网）
+python3 power/build.py   # 功率半导体 5 页（power/content.py 正文 + power/sources.py 来源），2026-12-16 起
 python3 bubble/build.py  # AI 泡沫监控页：读 world/ai_bubble.json（世界看板每日更新时现算）→ ai-bubble.html；json 缺失时整页显示待补
 python3 invest/build.py  # 长期投资笔记：invest/buffett_data.json → buffett-style.html（阅读模式；图片 invest/img/）
 python3 articles/build.py  # 周期笔记：articles/build.py → cycle-ledger.html（阅读模式）

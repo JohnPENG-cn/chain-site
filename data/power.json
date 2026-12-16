@@ -1,0 +1,836 @@
+{
+ "years": [
+  "2025",
+  "2026",
+  "2027"
+ ],
+ "down": [
+  {
+   "k": "xev",
+   "name": "新能源车（纯电 + 插混）",
+   "unit": "百万辆",
+   "q": [
+    20.0,
+    21.0,
+    22.5
+   ],
+   "v": [
+    330,
+    330,
+    330
+   ],
+   "val": [
+    66.0,
+    69.3,
+    74.2
+   ],
+   "qsrc": "2025：IEA 全球电动车销量超过 2000 万辆[iea_exec]；2026：Benchmark 1–10 月 1750 万辆，按月均推全年约 2100 万辆[ev_global]（估）；2027：+7%（估，欧洲与其他地区接替中国增长）",
+   "vsrc": "Yole：xEV 功率器件 2031 年 145 亿美元、2025–2031 年复合 14%[yole_xev]，倒推 2025 年 = 145 / 1.14^6 ≈ 66 亿美元（估）；÷ 2000 万辆 ≈ 330 美元/辆（估）。含主驱逆变器、OBC、DC-DC；单车价值假设不变",
+   "mix": [
+    0.62,
+    0.37,
+    0.01
+   ]
+  },
+  {
+   "k": "ice",
+   "name": "燃油车与普通混动",
+   "unit": "百万辆",
+   "q": [
+    70.0,
+    68.0,
+    67.0
+   ],
+   "v": [
+    35,
+    36,
+    36
+   ],
+   "val": [
+    24.5,
+    24.5,
+    24.1
+   ],
+   "qsrc": "全球轻型车约 9000 万辆减去电动车（估）",
+   "vsrc": "单车功率器件价值 35 美元（估）",
+   "mix": [
+    0.97,
+    0.02,
+    0.01
+   ]
+  },
+  {
+   "k": "pv",
+   "name": "光伏逆变器",
+   "unit": "GW",
+   "q": [
+    655,
+    556,
+    570
+   ],
+   "v": [
+    2.0,
+    1.9,
+    1.85
+   ],
+   "val": [
+    13.1,
+    10.6,
+    10.5
+   ],
+   "qsrc": "BNEF：2025 年 655GW、2026 年 556GW[bnef_pv]；2027：+2.5%（估，BNEF 称 2025 年水平要到 2030 年才回来）",
+   "vsrc": "每 W 功率器件 0.002 美元（估）；SiC 降价带动单 W 价值下降",
+   "mix": [
+    0.7,
+    0.29,
+    0.01
+   ]
+  },
+  {
+   "k": "ess",
+   "name": "储能变流器（PCS）",
+   "unit": "GW",
+   "q": [
+    90,
+    115,
+    135
+   ],
+   "v": [
+    2.5,
+    2.4,
+    2.3
+   ],
+   "val": [
+    2.2,
+    2.8,
+    3.1
+   ],
+   "qsrc": "全球储能新增功率（估，未取得公开装机数，待补）",
+   "vsrc": "每 W 功率器件 0.0025 美元（估）",
+   "mix": [
+    0.7,
+    0.29,
+    0.01
+   ]
+  },
+  {
+   "k": "ind",
+   "name": "工业（电机驱动、变频器、工业电源、轨交）",
+   "unit": "指数",
+   "q": [
+    1.0,
+    1.04,
+    1.08
+   ],
+   "v": [
+    55,
+    57,
+    58
+   ],
+   "val": [
+    55.0,
+    59.3,
+    62.6
+   ],
+   "qsrc": "2025 = 1；增速 4% / 4%（估；WSTS 称 2025 年工业类半导体 +5%[wsts_2025]）",
+   "vsrc": "2025 年工业功率器件 55 亿美元（估）",
+   "mix": [
+    0.9,
+    0.09,
+    0.01
+   ]
+  },
+  {
+   "k": "grid",
+   "name": "电网（HVDC、柔性输电、充电桩）",
+   "unit": "指数",
+   "q": [
+    1.0,
+    1.1,
+    1.12
+   ],
+   "v": [
+    18,
+    19,
+    19.5
+   ],
+   "val": [
+    18.0,
+    20.9,
+    21.8
+   ],
+   "qsrc": "增速 10% / 12%（估）",
+   "vsrc": "2025 年 18 亿美元（估）",
+   "mix": [
+    0.85,
+    0.15,
+    0.0
+   ]
+  },
+  {
+   "k": "dc",
+   "name": "数据中心与通信电源（含 AI）",
+   "unit": "指数",
+   "q": [
+    1.0,
+    1.55,
+    2.05
+   ],
+   "v": [
+    20,
+    20,
+    20
+   ],
+   "val": [
+    20.0,
+    31.0,
+    41.0
+   ],
+   "qsrc": "2026 +55%、2027 +32%（估：英飞凌数据中心电源收入 2026 财年约 22 亿欧元、2027 财年预计接近 40 亿欧元[cd_ifx_ai]，约 +80%，行业整体增速低于龙头）",
+   "vsrc": "2025 年 20 亿美元（估）",
+   "mix": [
+    0.72,
+    0.18,
+    0.1
+   ]
+  },
+  {
+   "k": "cons",
+   "name": "消费电子与其他（快充、家电、PC 电源）",
+   "unit": "指数",
+   "q": [
+    1.0,
+    0.99,
+    1.01
+   ],
+   "v": [
+    40,
+    41,
+    41
+   ],
+   "val": [
+    40.0,
+    40.6,
+    41.4
+   ],
+   "qsrc": "2026 −1%、2027 +2%（估：存储涨价压制手机、PC 出货）",
+   "vsrc": "2025 年 40 亿美元（估）",
+   "mix": [
+    0.9,
+    0.0,
+    0.1
+   ]
+  }
+ ],
+ "bu_total": {
+  "2025": 238.8,
+  "2026": 258.9,
+  "2027": 278.9
+ },
+ "by_tech": {
+  "sic": {
+   "2025": 6.5,
+   "2026": 6.8,
+   "2027": 7.8
+  },
+  "gan": {
+   "2025": 0.6,
+   "2026": 0.8,
+   "2027": 1.1
+  },
+  "si": {
+   "2025": 231.7,
+   "2026": 251.3,
+   "2027": 270.0
+  }
+ },
+ "tech_mix": {
+  "si": {
+   "2025": 190.6,
+   "2026": 206.0,
+   "2027": 220.7
+  },
+  "sic": {
+   "2025": 40.6,
+   "2026": 44.0,
+   "2027": 48.2
+  },
+  "gan": {
+   "2025": 7.6,
+   "2026": 8.8,
+   "2027": 10.0
+  }
+ },
+ "wsts_discrete": {
+  "2020": 238.04,
+  "2021": 303.37,
+  "2022": 339.93,
+  "2023": 355.3,
+  "2024": 310.26,
+  "2025": 307.28,
+  "2026": 356.45,
+  "2027": 396.48
+ },
+ "td_power": {
+  "2025": 252.0,
+  "2026": 292.3,
+  "2027": 325.1
+ },
+ "small_signal_share": 0.18,
+ "gvr_2025": 601.0,
+ "si": {
+  "2025": {
+   "demand": 231.7,
+   "full": 238.7,
+   "gap": 0.03,
+   "util": 0.8
+  },
+  "2026": {
+   "demand": 251.3,
+   "full": 255.4,
+   "gap": 0.016,
+   "util": 0.89
+  },
+  "2027": {
+   "demand": 270.0,
+   "full": 275.5,
+   "gap": 0.02,
+   "util": 0.9
+  }
+ },
+ "sic": {
+  "2025": {
+   "sub_cap": 650.0,
+   "up_util": 0.5,
+   "dev_util": 0.7,
+   "headroom": 1.0
+  },
+  "2026": {
+   "sub_cap": 650.0,
+   "up_util": 0.55,
+   "dev_util": 0.75,
+   "headroom": 0.82
+  },
+  "2027": {
+   "sub_cap": 680.0,
+   "up_util": 0.6,
+   "dev_util": 0.78,
+   "headroom": 0.67
+  }
+ },
+ "dev_bu_vs_td": {
+  "2025": -0.052,
+  "2026": -0.114,
+  "2027": -0.142
+ },
+ "cn": {
+  "2025": {
+   "share": 0.476,
+   "demand": 115.5,
+   "domestic": 51.2,
+   "imported": 64.3,
+   "local_rate": 0.444,
+   "by_tech": {
+    "si": {
+     "demand": 110.3,
+     "local": 0.45
+    },
+    "sic": {
+     "demand": 5.0,
+     "local": 0.3
+    },
+    "gan": {
+     "demand": 0.3,
+     "local": 0.45
+    }
+   }
+  },
+  "2026": {
+   "share": 0.466,
+   "demand": 122.5,
+   "domestic": 60.6,
+   "imported": 61.9,
+   "local_rate": 0.495,
+   "by_tech": {
+    "si": {
+     "demand": 117.1,
+     "local": 0.5
+    },
+    "sic": {
+     "demand": 5.1,
+     "local": 0.38
+    },
+    "gan": {
+     "demand": 0.4,
+     "local": 0.5
+    }
+   }
+  },
+  "2027": {
+   "share": 0.461,
+   "demand": 130.6,
+   "domestic": 70.0,
+   "imported": 60.6,
+   "local_rate": 0.536,
+   "by_tech": {
+    "si": {
+     "demand": 124.4,
+     "local": 0.54
+    },
+    "sic": {
+     "demand": 5.7,
+     "local": 0.45
+    },
+    "gan": {
+     "demand": 0.5,
+     "local": 0.55
+    }
+   }
+  }
+ },
+ "tornado": [
+  {
+   "k": "p8",
+   "name": "8 英寸硅基功率产能 2027 年",
+   "lo": -0.0306,
+   "hi": 0.0816,
+   "lo_m": 0.95,
+   "hi_m": 1.06,
+   "why": "三星、台积电退出 vs 中国 12 英寸功率线投产[bgb_8in]"
+  },
+  {
+   "k": "price",
+   "name": "硅基平均售价 2027 年",
+   "lo": -0.0306,
+   "hi": 0.0714,
+   "lo_m": 0.95,
+   "hi_m": 1.05,
+   "why": "涨价函 10–20% 的传导比例不确定[bgb_8in]"
+  },
+  {
+   "k": "ai",
+   "name": "AI 数据中心电源 2027 年规模",
+   "lo": 0.0593,
+   "hi": -0.0158,
+   "lo_m": 0.75,
+   "hi_m": 1.25,
+   "why": "英飞凌 2027 财年指引接近翻倍[cd_ifx_ai]；若云厂 2027 年资本开支放缓，取 −25%"
+  },
+  {
+   "k": "ind",
+   "name": "2027 年工业需求",
+   "lo": 0.0333,
+   "hi": 0.0078,
+   "lo_m": 0.94,
+   "hi_m": 1.06,
+   "why": "估"
+  },
+  {
+   "k": "xev",
+   "name": "2027 年新能源车销量",
+   "lo": 0.0345,
+   "hi": 0.01,
+   "lo_m": 0.92,
+   "hi_m": 1.06,
+   "why": "2026 年全球仅 +5%、中国下滑[ev_global]"
+  },
+  {
+   "k": "pv",
+   "name": "2027 年光伏装机",
+   "lo": 0.0232,
+   "hi": 0.0176,
+   "lo_m": 0.9,
+   "hi_m": 1.1,
+   "why": "BNEF 下修中国装机[bnef_pv]"
+  }
+ ],
+ "tornado_base": 0.0204,
+ "meta": {
+  "id": "power",
+  "name": "功率半导体",
+  "version": "2026-12-16",
+  "updated": "2026-12-16",
+  "schema": "chain/v1",
+  "unit": "市场空间：亿美元销售额；产能：8 英寸等效晶圆投片；SiC 另用 6 英寸等效衬底片"
+ },
+ "judgment": {
+  "title": "功率半导体：硅基在涨价，SiC 还在出清，2027 年利润往哪边走",
+  "dek": "硅基紧平衡、SiC 过剩出清，两个周期分开看；利润往自有产能的硅基 IDM 和 AI 电源器件迁移。"
+ },
+ "sources": [
+  {
+   "id": 1,
+   "key": "jeita_wsts",
+   "t": "WSTS 日本協議会：2026 年秋季半導体市場予測（2026-12-01 公表，按产品分类的年度金额）",
+   "u": "https://www.jeita.or.jp/japanese/stat/wsts/docs/20261201WSTS.pdf",
+   "used": "分立器件销售额（百万美元）：2020 23,804；2021 30,337；2022 33,993；2023 35,530；2024 31,026；2025 30,728；2026E 35,645；2027E 39,648。同比：2024 −12.7%、2025 −1.0%、2026 +16.0%、2027 +11.2%"
+  },
+  {
+   "id": 2,
+   "key": "wsts_autumn",
+   "t": "WSTS：Autumn 2026 Forecast press release（2026-12-01）",
+   "u": "https://www.wsts.org/esraCMS/extension/media/f/WST/7884/WSTS-Autumn-FC-Release-2026-12-01-draft.pdf",
+   "used": "2026 年分立器件 +16%，2027 年 +11%"
+  },
+  {
+   "id": 3,
+   "key": "wsts_2025",
+   "t": "WSTS：Global Semiconductor Market grows 26% in 2025 to $796B（2026-03-06）",
+   "u": "https://www.wsts.org/76/103/Global-Semiconductor-Market-grows-26-in-2025-to-796B",
+   "used": "2025 年分立器件全年略降；工业类半导体 +5%"
+  },
+  {
+   "id": 4,
+   "key": "sia_oct",
+   "t": "SIA：Global Semiconductor Sales Increase 5.9% Month-to-Month in October（2026-12-04）",
+   "u": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
+   "used": "WSTS 预计 2026 年全球半导体 1.8 万亿美元、2027 年 2.6 万亿美元"
+  },
+  {
+   "id": 5,
+   "key": "gvr",
+   "t": "Grand View Research：Power Semiconductor Market Size Report 摘要页（2026）",
+   "u": "https://www.grandviewresearch.com/industry-analysis/power-semiconductor-market-report",
+   "used": "功率半导体 2025 年 601 亿美元（含功率 IC）；分立 42%、硅 73%、汽车 33%；北美 43%"
+  },
+  {
+   "id": 6,
+   "key": "yole_xev",
+   "t": "Semiconductor Today 转述 Yole：xEV power chip market to more than double to $14.5bn by 2031（2026-08-17）",
+   "u": "https://www.semiconductor-today.com/news_items/2026/aug/yole-170826.shtml",
+   "used": "xEV 功率器件 2025–2031 年复合 14% 至 145 亿美元；IGBT 模块仍为主，接近 70 亿美元；SiC MOSFET 复合 21.5%，主要由中国纯电拉动；GaN 复合近 90% 但 2031 年仍很小；1.2kV 以上复合 27.4%；博世、瑞萨、罗姆因过剩重估 SiC 制造布局；中国车企自研电驱"
+  },
+  {
+   "id": 7,
+   "key": "yole_sic_2512",
+   "t": "Semiconductor Today 转述 Yole：Power SiC faces overcapacity downturn until 2027–2028（2025-12-18）",
+   "u": "https://www.semiconductor-today.com/news_items/2025/dec/yole-181225.shtml",
+   "used": "2025 年 SiC 上游利用率约 50%、器件线约 70%；下行持续到 2027–2028 年；器件收入 2030 年接近 100 亿美元；2024 年中国厂商约占 SiC 晶圆与外延产能 40%"
+  },
+  {
+   "id": 8,
+   "key": "yole_gan",
+   "t": "Semiconductor Today 转述 Yole：Power GaN device market growing at 35% CAGR to $3.5bn in 2031（2026-08-20）",
+   "u": "https://www.semiconductor-today.com/news_items/2026/aug/yole-200826.shtml",
+   "used": "功率 GaN 2031 年 35 亿美元、复合 35%；消费仍是最大一块（2031 年 17 亿）；电信/基础设施（含 AI 数据中心）复合 45% 至 7.5 亿；英诺赛科 2025 年第一；台积电退出后客户转向格芯、VIS、力积电"
+  },
+  {
+   "id": 9,
+   "key": "nami",
+   "t": "Nami Tech Solutions：SiC Wafer 8-Inch Transition（2026-08-24，转引 TrendForce、DIGITIMES、Yole）",
+   "u": "https://nami-ts.com/en/insights/sic-wafer-market-6to8",
+   "used": "6 英寸衬底：2024 年中跌破 500 美元、2024Q4 400 美元或更低、2025 年主流报价约 400 美元；2026 年 7 月报道触底回升但未给价格。中国 SiC 衬底年产能：2022 年 46 万片、2023 年 117 万片、2024 年预计 222 万片、2025 年预计 390 万片。2024 年全球 N 型衬底收入 10.4 亿美元（−9%）"
+  },
+  {
+   "id": 10,
+   "key": "ifx_fy26",
+   "t": "英飞凌：FY 2026 第四季度及全年业绩新闻稿（2026-11-10）",
+   "u": "https://www.infineon.com/press-release/2026/infpr202611-025",
+   "used": "2026 财年收入 163.53 亿欧元（+12%），分部利润率 19.7%；Q4 收入 47.06 亿欧元，分部利润率 23.8%；2027 财年预计收入增长 20% 以上、利润率提高约 5 个百分点；投资 30–35 亿欧元"
+  },
+  {
+   "id": 11,
+   "key": "cd_ifx_ai",
+   "t": "Converge Digest：Infineon Sees AI Infrastructure Demand Accelerates（2026-11-11，据英飞凌 11-10 投资者演示）",
+   "u": "https://convergedigest.com/infineon-data-center-power-revenue-4-billion-fy2027/",
+   "used": "数据中心电源收入 2026 财年约 22 亿欧元（AI 17 亿 + 传统 5 亿），2027 财年预计接近 40 亿欧元；2027 财年集团收入约 200 亿欧元；英飞凌估 AI 系统每 kW 半导体含量约 175 美元（100–250）"
+  },
+  {
+   "id": 12,
+   "key": "dresden",
+   "t": "Die Sachsen（dpa）：Infineon Opens New Semiconductor Plant in Dresden（2026-07-02）",
+   "u": "https://www.diesachsen.de/en/economy/infineon-opens-new-semiconductor-plant-in-dresden-3154932",
+   "used": "德累斯顿 Smart Power Fab 约 50 亿欧元，300 毫米功率器件，当地产能翻倍"
+  },
+  {
+   "id": 13,
+   "key": "on_q3",
+   "t": "onsemi：Third Quarter 2026 Results（2026-11-02）",
+   "u": "https://www.onsemi.com/company/news-media/press-announcements/en/onsemi-reports-third-quarter-2026-results",
+   "used": "收入 17.22 亿美元（+11%）；GAAP 毛利率 41.4%；AI 数据中心收入环比 +39%、同比 +175%；拟收购 Ferric"
+  },
+  {
+   "id": 14,
+   "key": "st_q3",
+   "t": "STMicroelectronics：Q3 2026 Financial Results（2026-10-29，Seeking Alpha 转载新闻稿）",
+   "u": "https://seekingalpha.com/pr/20704766",
+   "used": "功率与分立（P&D）部门收入 4.77 亿美元，同比 +11.3%；公司毛利率 37.3%"
+  },
+  {
+   "id": 15,
+   "key": "icv_igbt",
+   "t": "半导体产业纵横：交期拉长到52周，IGBT又缺了（2026-12-02）",
+   "u": "https://www.icviews.cn/news/38486/7",
+   "used": "富昌电子 11 月：英飞凌 IGBT 交期 14–52 周、安森美 15–52 周以上；低压 MOSFET 英飞凌 8–52 周。三星计划 2030 年底前终止 8 英寸代工。代工价涨 5–20%，封测涨近 30%。全球 IGBT 海外厂商合计超 70%。斯达前三季度归母净利 −75.10%；士兰微 11 月把 12 英寸项目改用于新增年产 20.4 万片 IGBT 及模拟芯片；Yole：IGBT 2030 年 134 亿美元、复合 7.5%"
+  },
+  {
+   "id": 16,
+   "key": "icv_sic",
+   "t": "半导体产业纵横：一边增资一边撤退，第三代半导体洗牌真相（2026-12-16）",
+   "u": "https://www.icviews.cn/news/38976/7",
+   "used": "安森美搁置 20 亿美元 SiC 扩产；三星收缩 SiC 与 GaN；台积电计划 2027 年 7 月全面停止 GaN 代工；Wolfspeed 2025 年 6 月申请破产保护、9 月底完成重整；SiC 车规认证 2–3 年；GaN 在数据中心用于板载 DC-DC"
+  },
+  {
+   "id": 17,
+   "key": "bgb_8in",
+   "t": "远瞻慧库：功率半导体涨价，三星却先关掉一座8英寸厂（2026-10-21，部分数据出自华源证券 2026-10-19 报告，二手转引）",
+   "u": "https://www.baogaobox.com/insights/261020000029396.html",
+   "used": "涨价函：捷捷 MOS 10–20%（2-01）、华润微最低 10%、新洁能 10% 起、英飞凌 10–20%（7-01）、斯达 15% 起、芯联 15–25%；全球 8 英寸产能增速 2026 年 −2.4%；TrendForce：8 英寸代工利用率 2025 年 75–80% → 2026 年 85–90%；GaN 稼动率 2024 年 30%、2025 年 42%、2026 年有望超 61%，2027 年现有约 140 万片产能被吃光；MOSFET 国产化率 2022 年 35.3% → 2026 年 64.5%；汽车 IGBT 2021 年 31% → 2024 年 65–70%；2025 年国内 SiC、IGBT 等国产化率突破 20%"
+  },
+  {
+   "id": 18,
+   "key": "jj_1211",
+   "t": "21 财经：芯片元器件迎来新一轮涨价（2026-12-11，转述国金证券 2026-11-25 报告）",
+   "u": "https://m.21jingji.com/article/20261211/herald/57a761476415bc08fd5ae464d71fe29f.html",
+   "used": "国金：功率半导体进入基本面修复，2027 年景气有望延续；海外 8 英寸产能进入收缩周期；2026 前三季度捷捷 +39.1%、扬杰 +34.3%、新洁能约 +36%"
+  },
+  {
+   "id": 19,
+   "key": "bnef_pv",
+   "t": "PV Tech：BloombergNEF Global solar market entered unprecedented slump in 2026（2026-11-30）",
+   "u": "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/",
+   "used": "全球光伏新增装机 2025 年 655GW → 2026 年 556GW；中国约 243GW，同比少约 140GW；2025 年水平要到 2030 年才回来"
+  },
+  {
+   "id": 20,
+   "key": "iea_exec",
+   "t": "IEA：Global EV Outlook 2026 Executive summary",
+   "u": "https://www.iea.org/reports/global-ev-outlook-2026/executive-summary",
+   "used": "2025 年全球电动车销量增长 20% 至超过 2000 万辆；中国生产全球近 75% 的电动车；2026 年一季度全球约 390 万辆，同比 −8%"
+  },
+  {
+   "id": 21,
+   "key": "ev_global",
+   "t": "The CEO Lens：The global EV market in numbers（2026-12-11，Benchmark Mineral Intelligence 数据）",
+   "u": "https://theceolens.com/the-global-ev-market-in-numbers-china-shrinks-europe-and-the-rest-grow/",
+   "used": "2026 年 1–10 月全球电动车 1750 万辆（+5%）；中国 910 万辆（−11%）、欧洲 450 万辆（+31%）、其他地区 260 万辆（+93%）"
+  },
+  {
+   "id": 22,
+   "key": "jj_ev",
+   "t": "21 财经 / 每经：前11个月，纯电乘用车累计销量首超燃油车（2026-12-10，中汽协）",
+   "u": "https://m.21jingji.com/article/20261210/herald/f5eea7c0281dfd8037b9357de7883d0e.html",
+   "used": "1–11 月中国新能源汽车销量 1646.1 万辆（+11.4%），占新车 56%；乘联分会预计 2027 年渗透率接近 70%"
+  },
+  {
+   "id": 23,
+   "key": "mrj_ev",
+   "t": "每日经济新闻：1至11月我国汽车出口突破千万辆（2026-12-10，中汽协）",
+   "u": "https://www.mrjjxw.com/articles/2026-12-10/4674781.html",
+   "used": "1–11 月新能源汽车出口 517.4 万辆（+1.2 倍）；汽车内销 −23%"
+  },
+  {
+   "id": 24,
+   "key": "plat_capex",
+   "t": "Platformonomics：Follow the CAPEX, Q3 2026 Scoreboard（2026-10-30）",
+   "u": "https://platformonomics.com/2026/10/follow-the-capex-q3-2026-scoreboard/",
+   "used": "四大云厂 2026 年资本开支指引合计 7200–7400 亿美元；Q3 合计超 2100 亿（同比 +84%）；2027 年均表示继续增加"
+  },
+  {
+   "id": 25,
+   "key": "silan_q3",
+   "t": "士兰微：2026 年第三季度报告（上交所，2026-10-31）",
+   "u": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/600460_20261031_JGGV.pdf",
+   "used": "Q3 收入 36.76 亿元（+8.85%）；前三季度 109.38 亿元（+12.61%），归母净利 5.34 亿元（+52.91%）；白电 IPM 增速放缓"
+  },
+  {
+   "id": 26,
+   "key": "yj_q3",
+   "t": "扬杰科技：2026 年第三季度报告（证券之星转载，2026-10-27）",
+   "u": "https://stock.stockstar.com/notice/SN2026102700044514.shtml",
+   "used": "前三季度收入 71.83 亿元（+34.31%），归母净利 12.40 亿元（+37.93%）（页面乱码，数字按表格读取）"
+  },
+  {
+   "id": 27,
+   "key": "sd_sina",
+   "t": "新浪财经：斯达半导 2026 年三季报解读（2026-10-29）",
+   "u": "https://finance.sina.com.cn/stock/aiassist/yjbg/2026-10-29/doc-iniwwtux5297421.shtml",
+   "used": "前三季度毛利率 19.70%（−8.20 个百分点）；Q3 毛利率 18.24%；模块收入占 97.56%"
+  },
+  {
+   "id": 28,
+   "key": "eefocus_imp",
+   "t": "与非网：中国半导体进出口数据（海关数据，分立器件）",
+   "u": "https://www.eefocus.com/article/1985690.html",
+   "used": "2025 年中国分立器件（含功率、传感、光器件等）出口 475 亿美元（−1.3%），进口 275 亿美元（+3.4%）"
+  },
+  {
+   "id": 29,
+   "key": "mofcom_ga46",
+   "t": "商务部公告 2026 年第 59 号：继续调整实施公告 2024 年第 46 号（2026-11-24）",
+   "u": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_2c2f13b7cf8a47cf85a0411daa1e64f8.html",
+   "used": "2026-11-28 至 2027-01-27，46 号公告第二款（镓、锗、锑等对美出口原则上不予许可）暂停实施"
+  },
+  {
+   "id": 30,
+   "key": "bjd_ga",
+   "t": "商务部：《关于加强相关两用物项对美国出口管制的公告》第二款暂停实施（2025-11-09）及 2024 年第 46 号公告原文",
+   "u": "https://news.bjd.com.cn/2025/11/09/11396906.shtml",
+   "used": "2024-12-03 起原则上不予许可镓、锗、锑对美出口；2025-11-09 起暂停至 2026-11-27"
+  },
+  {
+   "id": 31,
+   "key": "voa_ga",
+   "t": "美国之音：中国延长对美国出口关键矿产禁令的暂停期（2026-11-26）",
+   "u": "https://www.voachinese.com/a/china-temporarily-extends-suspension-of-dual-use-rare-earth-export-controls-for-us-20261125/8227930.html",
+   "used": "延期与关税休战期限大致对齐；一般许可要求仍在"
+  },
+  {
+   "id": 32,
+   "key": "sx_solar",
+   "t": "SemiconductorX：Energy and Solar Semiconductors",
+   "u": "https://semiconductorx.com/sector-solar.html",
+   "used": "2024 年全球逆变器出货 589GWac；华为、阳光占 55%；中国逆变器厂商采购英飞凌、ST、安森美及斯达的 SiC/IGBT 模块"
+  },
+  {
+   "id": 33,
+   "key": "nvidia_800v",
+   "t": "BIS Infotech：AOS and NVIDIA Planning Collaboration for 800 VDC Framework",
+   "u": "https://www.bisinfotech.com/aos-broad-portfolio-can-reinforce-nvidias-innovative-800-vdc-architecture/",
+   "used": "800VDC 架构端到端效率提升最多 5%、铜用量减少 45%"
+  }
+ ],
+ "not_opened": [
+  {
+   "t": "Yole Group 官网：The evolving landscape of SiC and GaN markets",
+   "u": "https://www.yolegroup.com/strategy-insights/the-evolving-landscape-of-sic-and-gan-markets/",
+   "why": "抓取被拒，未读"
+  },
+  {
+   "t": "Omdia：Power Discrete Market Tracker 2025",
+   "u": "https://omdia.tech.informa.com/om138756/power-discrete-market-tracker--2025-analysis",
+   "why": "抓取被拒，未读"
+  },
+  {
+   "t": "Reuters：China extends suspension of ban on US-bound gallium…（2026-11-24）",
+   "u": "https://www.reuters.com/markets/commodities/china-extends-suspension-ban-us-bound-gallium-germanium-antimony-exports-2026-11-24/",
+   "why": "401，未读；同一事实改用商务部公告"
+  },
+  {
+   "t": "Morningstar / Dow Jones：Infineon Lifts AI Sales Goal",
+   "u": "https://www.morningstar.com/news/dow-jones/2026111016",
+   "why": "403，未读"
+  },
+  {
+   "t": "中研网：2025 中国功率半导体行业竞争格局",
+   "u": "https://www.chinairn.com/hyzx/20250424/115704942.shtml",
+   "why": "504，未读"
+  }
+ ],
+ "predictions": [
+  {
+   "id": "P1",
+   "text": "2027 年 WSTS 分立器件销售额增长 ≥8%",
+   "due": "2028-02",
+   "check": "WSTS 年度结果",
+   "status": "pending"
+  },
+  {
+   "id": "P2",
+   "text": "2027 年 6 月底 IGBT 最长交期仍 ≥30 周",
+   "due": "2027-06-30",
+   "check": "分销商报告",
+   "status": "pending"
+  },
+  {
+   "id": "P3",
+   "text": "2027 年底 6 英寸 SiC 衬底报价仍 <600 美元",
+   "due": "2027-12-31",
+   "check": "TrendForce",
+   "status": "pending"
+  },
+  {
+   "id": "P4",
+   "text": "英飞凌 2027 财年数据中心电源收入 ≥35 亿欧元",
+   "due": "2027-11",
+   "check": "英飞凌年报",
+   "status": "pending"
+  },
+  {
+   "id": "T1",
+   "text": "约束在 2028 年前后从 8 英寸晶圆转向 12 英寸爬坡与模块封装",
+   "due": "2028-12-31",
+   "check": "交期与扩产公告",
+   "status": "pending"
+  },
+  {
+   "id": "C1",
+   "text": "2027 年中国功率器件国产化率（按金额）≥50%",
+   "due": "2028-03",
+   "check": "公司年报 / 海关",
+   "status": "pending"
+  },
+  {
+   "id": "X1",
+   "text": "四大云厂 2027 年资本开支合计不低于 2026 年",
+   "due": "2027-03",
+   "check": "财报指引",
+   "status": "pending"
+  }
+ ],
+ "falsify": [
+  {
+   "j": "J1 硅基紧到 2027 年",
+   "counter": "12 英寸功率产能爬坡；斯达半导利润下降",
+   "falsify": "IGBT 最长交期 ≤26 周，或 2027 年分立器件销售额同比 <+3%",
+   "ind": "交期、WSTS",
+   "th": "26 周 / +3%",
+   "now": "52 周；+16%",
+   "st": "ok"
+  },
+  {
+   "j": "J2 SiC 2027 年仍在出清",
+   "counter": "2026 年 7 月报道衬底触底回升",
+   "falsify": "6 英寸衬底报价 ≥600 美元",
+   "ind": "TrendForce",
+   "th": "600 美元",
+   "now": "约 400 美元（2025）",
+   "st": "ok"
+  },
+  {
+   "j": "J3 利润向自有产能硅基 IDM 与 AI 电源器件迁移",
+   "counter": "AI 带动 SiC 高压整流需求",
+   "falsify": "模块厂毛利率回升超过 IDM",
+   "ind": "季报毛利率",
+   "th": "模块厂毛利率同比变动 > IDM",
+   "now": "斯达 19.70%；安森美 41.4%",
+   "st": "ok"
+  },
+  {
+   "j": "CJ1 中国替代先在中低压和模块",
+   "counter": "国产 SiC 主驱进入车企供应链",
+   "falsify": "国产 SiC 主驱在中国 800V 车型份额 >50%",
+   "ind": "车型拆解",
+   "th": "50%",
+   "now": "待补",
+   "st": "watch"
+  }
+ ],
+ "interface": {
+  "rows": [
+   [
+    "产出单位",
+    "亿美元销售额"
+   ],
+   [
+    "硅基满产可供 2026/2027",
+    "255.4 / 275.5 亿美元（估）"
+   ],
+   [
+    "价格",
+    "2026 年涨价函 10–20%"
+   ],
+   [
+    "单耗",
+    "新能源车约 330 美元/辆（估）；AI 系统约 175 美元/kW（英飞凌）"
+   ]
+  ],
+  "formula": "下游可出货量受功率器件供给约束时：min(各环节可供)"
+ },
+ "changelog": [
+  {
+   "date": "2026-12-16",
+   "text": "首稿：新品类功率半导体并入链库"
+  }
+ ]
+}
