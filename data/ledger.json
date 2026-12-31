@@ -1,6 +1,6 @@
 {
  "schema": "ledger/v1",
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "note": "全局判断总账（唯一来源）。判断原文与各研究页一致。概率初稿于 2026-10-22 起草；2026-11-20 起按证据入账（状态、概率、新预测），John 可随时纠正。打分：到期后 outcome 填 命中/未中，build.py 自动算 Brier =（概率 − 结果）²，结果命中=1、未中=0。2026-11-20 起并入「宏观」本：世界页预测账本 L1–L6 → G40–G45，新增 P070（W1）、P071（W2）；五盏灯 → 判断的挂钩见 lights。",
  "status_legend": {
   "有效": "页面上“未触发”",
@@ -1188,6 +1188,12 @@
      "w": "支持",
      "t": "10-22 COMEX 近月转为对 LME 贴水，金属回流 LME 仓库；LME 库存 27.3 万吨（7-24 以来最高，约 62% 在美国），LME 三月铜跌至五周低点",
      "src": "https://www.kitco.com/news/off-the-wire/2026-10-22/copper-price-falls-five-week-low-lme-inventory-build-continues"
+    },
+    {
+     "d": "2026-12-31",
+     "w": "待核",
+     "t": "白宫 2026-12-30（美东）事实清单：特朗普签署第 232 条款公告，2027-01-01 起对进口精炼铜及铜合金征 15% 关税，2028-01-01 起升至 30%；商务部未来数周将提议把更多铜衍生产品纳入征税范围。关税从未决变为已定。【推断】关税可能使美国内外铜价分化；是否改变 G32「价格跟美国以外走」还需看后续价差和库存，仅追加待核证据。",
+     "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
     }
    ],
    "since": "2026-10-22",
@@ -1283,18 +1289,26 @@
    "book": "全球",
    "page": "cu.html",
    "text": "J4 2027 先紧后松，基准 13,700（↔④）",
-   "status": "受挑战",
+   "status": "证伪",
    "falsify": "2027Q4 均价比 2027Q1 高 5% 以上；或精铜关税宣布（改用牛市情景）",
    "th": "Q4 ÷ Q1 > 1.05",
    "due": "",
    "prob": 0.35,
-   "reason": "入账后无新证据；关税变量未决",
+   "reason": "2026-12-31：原文证伪条件含「精铜关税宣布（改用牛市情景）」，现已触发。按铜页规则改看牛市情景 16,375 美元/吨（区间 15,000–18,000）。保留原概率供到期后计算 Brier。（白宫 2026-12-30）",
    "outcome": "",
    "brier": null,
    "since": "2026-10-22",
    "ref": "大宗商品价格路径点预测：外部视角命中率低",
    "prob_state": "初稿",
-   "horizon": "2027-12-31"
+   "horizon": "2027-12-31",
+   "ev": [
+    {
+     "d": "2026-12-31",
+     "w": "触发证伪",
+     "t": "白宫 2026-12-30（美东）事实清单：特朗普签署第 232 条款公告，2027-01-01 起对进口精炼铜及铜合金征 15% 关税，2028-01-01 起升至 30%；商务部未来数周将提议把更多铜衍生产品纳入征税范围。原文证伪条件含「精铜关税宣布（改用牛市情景）」，现已触发。按铜页规则改看牛市情景 16,375 美元/吨（区间 15,000–18,000）。保留原概率供到期后计算 Brier。",
+     "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    }
+   ]
   },
   {
    "gid": "G36",
@@ -1304,12 +1318,12 @@
    "book": "全球",
    "page": "cu.html",
    "text": "J5 熊市不是主情景",
-   "status": "受挑战",
+   "status": "有效",
    "falsify": "白宫明确不征或推迟 ≥ 6 个月",
    "th": "连续 1 个月 < 0",
    "due": "",
-   "prob": 0.5,
-   "reason": "入账后无新证据",
+   "prob": 0.6,
+   "reason": "2026-12-31：关税宣布排除了其证伪条件「白宫明确不征或推迟 ≥6 个月」，熊市情景的主要触发因素消失；【推断】美国继续吸收精铜，美国库存大规模回流的可能性下降。概率 0.50→0.60，状态受挑战→有效。（白宫 2026-12-30）",
    "outcome": "",
    "brier": null,
    "since": "2026-10-22",
@@ -1322,6 +1336,12 @@
      "w": "削弱",
      "t": "黄标清理。COMEX−LME 价差 11-04 约 −85 美元（Platts），11-09 回到约 +80（路透经 LME Insight），没有连续 1 个月为负，阈值未触发。但 LME 库存 11-26 为 337,925 吨，较 8-14 低点 +62%，新增多来自美国港口；BMO 估 3–10 万吨美国阴极铜订往中国：熊市情景的「美国库存回流」没等关税决定就开始了。证伪条件（白宫明确不征或推迟 ≥6 个月）未出现，状态与概率不改；铜页熊市概率已由 0.30 调到 0.40，仍低于基准 0.45。",
      "src": "https://www.lmeinsight.com/copper-is-getting-cheaper-so-why-is-china-paying-record-premiums-to-secure-it/"
+    },
+    {
+     "d": "2026-12-31",
+     "w": "支持",
+     "t": "白宫 2026-12-30（美东）事实清单：特朗普签署第 232 条款公告，2027-01-01 起对进口精炼铜及铜合金征 15% 关税，2028-01-01 起升至 30%；商务部未来数周将提议把更多铜衍生产品纳入征税范围。关税宣布排除了其证伪条件「白宫明确不征或推迟 ≥6 个月」，熊市情景的主要触发因素消失；【推断】美国继续吸收精铜，美国库存大规模回流的可能性下降。概率 0.50→0.60，状态受挑战→有效。",
+     "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
     }
    ]
   },
@@ -2701,6 +2721,12 @@
      "w": "待核",
      "t": "LME 现货 12-03 结算 12,276.5 美元，比 11-26 的 11,965 回升约 2.6%，仍低于基准区间下沿 12,800；LME 库存 34.75 万吨（单日 −4,850 吨），COMEX 81.1 万短吨基本持平，洋山溢价约 405 美元（路透 12-03）。中国现货紧、美国库存高的格局没变，概率不改。",
      "src": "https://www.westmetall.com/de/markdaten.php?action=show_table_average&field=LME_Cu_cash"
+    },
+    {
+     "d": "2026-12-31",
+     "w": "削弱",
+     "t": "白宫 2026-12-30（美东）事实清单：特朗普签署第 232 条款公告，2027-01-01 起对进口精炼铜及铜合金征 15% 关税，2028-01-01 起升至 30%；商务部未来数周将提议把更多铜衍生产品纳入征税范围。关税已宣布，基准情景原前提是 2027 年上半年仍无关税决定；价格路径转看牛市情景，但 LME 全年均价尚未可知，仅追加证据，概率不改。",
+     "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
     }
    ]
   },
@@ -2722,7 +2748,15 @@
    "outcome": "待验证",
    "brier": null,
    "since": "2026-10-22",
-   "ref": ""
+   "ref": "",
+   "ev": [
+    {
+     "d": "2026-12-31",
+     "w": "削弱",
+     "t": "白宫 2026-12-30（美东）事实清单：特朗普签署第 232 条款公告，2027-01-01 起对进口精炼铜及铜合金征 15% 关税，2028-01-01 起升至 30%；商务部未来数周将提议把更多铜衍生产品纳入征税范围。已宣布 2028-01-01 税率升至 30%；【推断】加税前可能再吸引金属流向美国，削弱 2027 年下半年价格回落的判断，仅追加证据，概率不改。",
+     "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    }
+   ]
   },
   {
    "gid": "P054",
@@ -2732,12 +2766,12 @@
    "book": "全球",
    "page": "cu.html",
    "text": "2027-01-01 美国不会对精炼铜开征 15% 的 Section 232 关税",
-   "status": "有效",
+   "status": "证伪",
    "falsify": "到期不成立即为错；验证来源：白宫公告 / 联邦公报",
    "check": "白宫公告 / 联邦公报",
    "due": "2027-01-05",
    "prob": 0.85,
-   "reason": "COMEX–LME 价差隐含约 8% 开征概率，政治不确定性另留余量",
+   "reason": "2026-12-31：已签署的公告与「2027-01-01 不会开征 15% 精炼铜关税」直接相反，判证伪；保留原概率供到期后计算 Brier，2027-01-05 到期打分。（白宫 2026-12-30）",
    "prob_state": "初稿",
    "outcome": "待验证",
    "brier": null,
@@ -2765,6 +2799,12 @@
      "w": "支持",
      "t": "截至 12-04 白宫未下令对精炼铜征 15% 的 232 关税，联邦公报也无公告（Skillings、Tacto 12-07）。离 2027-01-01 不到三周，到期日 2027-01-05。概率不改。",
      "src": "https://www.skillings.net/copper-tariff/"
+    },
+    {
+     "d": "2026-12-31",
+     "w": "触发证伪",
+     "t": "白宫 2026-12-30（美东）事实清单：特朗普签署第 232 条款公告，2027-01-01 起对进口精炼铜及铜合金征 15% 关税，2028-01-01 起升至 30%；商务部未来数周将提议把更多铜衍生产品纳入征税范围。已签署的公告与「2027-01-01 不会开征 15% 精炼铜关税」直接相反，判证伪；保留原概率供到期后计算 Brier，2027-01-05 到期打分。",
+     "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
     }
    ],
    "since": "2026-10-22",
@@ -3852,5 +3892,55 @@
    "美国管制（G06/G08/G16/P013/P065–P069）是事件驱动，不做灯，留周报「变化点」",
    "灯③投票指标偏慢（保证金债务月度、滞后约 50 天）：建议 VIX 期限结构升为投票指标（未实施）"
   ]
- }
+ },
+ "update_log": [
+  {
+   "d": "2026-12-31",
+   "gid": "P054",
+   "status": "有效→证伪",
+   "prob": "0.85→0.85",
+   "t": "已签署的公告与「2027-01-01 不会开征 15% 精炼铜关税」直接相反，判证伪；保留原概率供到期后计算 Brier，2027-01-05 到期打分。",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  },
+  {
+   "d": "2026-12-31",
+   "gid": "G35",
+   "status": "受挑战→证伪",
+   "prob": "0.35→0.35",
+   "t": "原文证伪条件含「精铜关税宣布（改用牛市情景）」，现已触发。按铜页规则改看牛市情景 16,375 美元/吨（区间 15,000–18,000）。保留原概率供到期后计算 Brier。",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  },
+  {
+   "d": "2026-12-31",
+   "gid": "G36",
+   "status": "受挑战→有效",
+   "prob": "0.5→0.6",
+   "t": "关税宣布排除了其证伪条件「白宫明确不征或推迟 ≥6 个月」，熊市情景的主要触发因素消失；【推断】美国继续吸收精铜，美国库存大规模回流的可能性下降。概率 0.50→0.60，状态受挑战→有效。",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  },
+  {
+   "d": "2026-12-31",
+   "gid": "G32",
+   "status": "有效→有效",
+   "prob": "0.6→0.6",
+   "t": "关税从未决变为已定。【推断】关税可能使美国内外铜价分化；是否改变 G32「价格跟美国以外走」还需看后续价差和库存，仅追加待核证据。",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  },
+  {
+   "d": "2026-12-31",
+   "gid": "P052",
+   "status": "有效→有效",
+   "prob": "0.45→0.45",
+   "t": "关税已宣布，基准情景原前提是 2027 年上半年仍无关税决定；价格路径转看牛市情景，但 LME 全年均价尚未可知，仅追加证据，概率不改。",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  },
+  {
+   "d": "2026-12-31",
+   "gid": "P053",
+   "status": "有效→有效",
+   "prob": "0.55→0.55",
+   "t": "已宣布 2028-01-01 税率升至 30%；【推断】加税前可能再吸引金属流向美国，削弱 2027 年下半年价格回落的判断，仅追加证据，概率不改。",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  }
+ ]
 }
