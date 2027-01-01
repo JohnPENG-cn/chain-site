@@ -1,4 +1,4 @@
-# 铜 v0.2（2026-11-27）
+# 铜 v0.3（2027-01-01）
 
 > 由 cu/build.py 生成，不要手改。网页：cu.html。公开数据整理，不构成投资建议。
 
@@ -9,10 +9,10 @@
 
 ## 情景（2027 年均价，美元/吨）
 
-- 熊市：美国库存回流（40%）：11,600（10,500–12,500）；触发：美国明确不征精铜关税或正式推迟 ≥ 6 个月 → COMEX 升水消失、美国库存回流 LME；中国信贷脉冲继续 < −2%；Grasberg、Kamoa 按计划恢复
-- 基准：悬而未决、先紧后松（45%）：13,700（12,800–14,700）；触发：2027 年上半年仍无关税决定，美国库存留在原地；美国以外小幅缺口，上半年最紧；下半年 Grasberg 回到约 80%、Kamoa 380–420 千吨、TC 回升，价格回落
-- 牛市：最后一波进美国 / 供给再出事（15%）：16,375（15,000–18,000）；触发：精铜关税宣布（提前 6–8 周）→ 最后一波金属进美国；或智利 / Grasberg 再延误；或中国开始国储收储
-- 概率加权：13,261
+- 熊市：美国库存回流（20%）：11,600（10,500–12,500）；触发：美国明确不征精铜关税或正式推迟 ≥ 6 个月 → COMEX 升水消失、美国库存回流 LME；中国信贷脉冲继续 < −2%；Grasberg、Kamoa 按计划恢复
+- 原基准：中间价格、先紧后松（30%）：13,700（12,800–14,700）；触发：原触发条件（2027 年上半年仍无关税决定）已失效；现仅表示中间价格路径；美国以外小幅缺口，上半年最紧；下半年 Grasberg 回到约 80%、Kamoa 380–420 千吨、TC 回升，价格回落
+- 牛市：美国库存隔离 / 供给再出事（50%）：16,375（15,000–18,000）；触发：精铜关税宣布（提前 6–8 周）→ 最后一波金属进美国；或智利 / Grasberg 再延误；或中国开始国储收储
+- 概率加权：14,618
 
 ## 一致预期
 
@@ -137,3 +137,5 @@
 67. LME Insight 2026-11-12：COMEX 对 LME 溢价 8 月超 700 美元，11 月初短暂转为贴水，11-09 回到约 +80；新到美国的铜更多进 LME 仓库 https://www.lmeinsight.com/copper-is-getting-cheaper-so-why-is-china-paying-record-premiums-to-secure-it/
 68. Novaex 2026-11-27 周报（引 Fastmarkets、BMO、CRU）：洋山溢价上周纪录 500 美元后回到 450；BMO 估 3–10 万吨美国阴极铜订往中国；LME 三月 11-25 为 11,758 https://novaex.ai/blog/base-metals-weekly-summary-27-november-2026-copper-aluminium-zinc-and-nickel-against-your-book/
 69. Mining Weekly 2026-11-24（彭博）：2027 铜精矿长单未谈成，Antofagasta 报约 −200 美元/吨，铜陵口头约 −80，部分中国冶炼厂现金盈亏平衡约 −90；CRU 预计 −50 至 −100；硫酸价格回落 https://www.miningweekly.com/article/copper-smelters-face-worsening-squeeze-as-negotiations-stall-2026-11-24
+70. 白宫 2026-12-30 事实清单：Section 232 精炼铜及铜合金 2027-01-01 起征 15%，2028-01-01 起 30%；商务部将提议扩大铜衍生产品范围 https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/
+71. 华泰期货 2026-12-31（新浪财经）：沪铜主力 12-31 涨停 99,700 元/吨；COMEX−LME 现货约 +395 美元/吨；认为关税后新增进口美国无利可图，美国库存转为沉淀库存 https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfyxmq1022671.shtml

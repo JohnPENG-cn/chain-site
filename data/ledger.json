@@ -638,7 +638,15 @@
    "since": "2026-10-22",
    "ref": "“某环节在某季度先松/见顶”这类定时判断：外部视角下命中率低，默认不高于 50%",
    "prob_state": "初稿",
-   "horizon": "2027-12-31"
+   "horizon": "2027-12-31",
+   "ev": [
+    {
+     "d": "2027-01-01",
+     "w": "支持",
+     "t": "黄标清理：钜亨 12-25 转述摩根士丹利：华为、海光等国产加速卡出货主要受 HBM 供应和先进制程良率限制；测算 2027 年国产 HBM3E 只能支撑约 80 万颗加速卡。约束仍指向 HBM，与 2027 年封装让位给 HBM 方向一致；未给 2026 年底国内 2.5D 产能，且为二手转述，状态受挑战、概率 0.45 不改。",
+     "src": "https://hao.cnyes.com/post/284204"
+    }
+   ]
   },
   {
    "gid": "G16",
@@ -688,7 +696,15 @@
    "since": "2026-10-22",
    "ref": "“某环节在某季度先松/见顶”这类定时判断：外部视角下命中率低，默认不高于 50%；单一材料“下一个卡点”判断",
    "prob_state": "初稿",
-   "horizon": "2027-12-31"
+   "horizon": "2027-12-31",
+   "ev": [
+    {
+     "d": "2027-01-01",
+     "w": "待核",
+     "t": "黄标清理：搜了 12 月下旬 CoWoS、ABF 载板、欣兴、揖斐电及 PCB 材料消息；近期报道多为载板和研究机构对国产 HBM 的转述，揖斐电 Rubin 载板良率传闻（12-30）无官方确认。未找到味之素对华减供或否认减供的公告，也未见国产卡因载板延迟交付的可信报道。状态受挑战、概率 0.40 不改。",
+     "src": "https://cloudnews.tech/unimicron-ibiden-rubin-yield-rumour-abf-substrate-supply/"
+    }
+   ]
   },
   {
    "gid": "G18",
@@ -1420,6 +1436,12 @@
      "w": "支持",
      "t": "黄标清理。11-24 长单谈判：Antofagasta 报约 −200 美元/吨，部分中国冶炼厂现金盈亏平衡约 −90；硫酸价格近几个月回落，此前靠硫酸撑住的利润在收窄；CRU 称深度负值基准会触发冶炼需求调整（彭博经 Mining Weekly）。减产压力在加大，但未见 SMM 月产量落到阈值以下的数据，只追加证据，状态与概率不改。",
      "src": "https://www.miningweekly.com/article/copper-smelters-face-worsening-squeeze-as-negotiations-stall-2026-11-24"
+    },
+    {
+     "d": "2027-01-01",
+     "w": "待核",
+     "t": "黄标清理：BT财经 12-20 称多家国内铜冶炼厂倡议在设计产能基础上减产 10% 以上，但未列企业名称，也未见倡议原文；Mysteel 12-28 铜精矿周况仅称部分冶炼厂减产约 20%。均为二手或未核实原件，实际产量仍待 SMM，状态受挑战、概率 0.50 不改。",
+     "src": "https://www.businesstimescn.com/articles/635260.html"
     }
    ],
    "since": "2026-10-22",
@@ -1648,7 +1670,7 @@
    "outcome": "待验证",
    "brier": null,
    "since": "2026-10-22",
-   "ref": "",
+   "ref": "参考类：韩国芯片出口同比处于高位、随后回落的月份；2026-11 芯片出口 +264.9%，2026-12 +258%，距 +100% 仍远；无完整历史频率统计，不另编基准率；出处：Korea Times 2027-01-01 https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
    "ev": [
     {
      "d": "2026-11-27",
@@ -1910,7 +1932,7 @@
    "outcome": "待验证",
    "brier": null,
    "since": "2026-10-22",
-   "ref": "",
+   "ref": "参考类：同一组先进封装设备商（弘塑、辛耘、万润）相邻季度营收同比；前一季 2026 年 7–9 月合计 +43%，高于 30% 门槛，11 月三家均两位数增长；无更长历史统计，不另编基准率；出处：MOPS 月营收，工商时报 2026-12-10 https://www.ctee.com.tw/news/20261210700215-439901",
    "ev": [
     {
      "d": "2026-12-18",
@@ -2708,13 +2730,13 @@
    "falsify": "到期不成立即为错；验证来源：LME / Westmetall 年均价",
    "check": "LME / Westmetall 年均价",
    "due": "2028-01-15",
-   "prob": 0.45,
-   "reason": "与页面三情景一致：基准情景概率 50%。2026-11-27 调为 0.45：LME 现货 11-26 为 11,965，低于区间下沿 12,800；COMEX 溢价消失、美国金属回流 LME，熊市情景的机制在无关税决定时已开始；铜页三情景同步调为 熊 0.40 / 基准 0.45 / 牛 0.15",
-   "prob_state": "初稿",
+   "prob": 0.4,
+   "reason": "2027-01-01 调整 0.45→0.40：同步铜页情景：精铜关税落地后，熊 / 原基准 / 牛改为 20% / 30% / 50%，原基准区间 12,800–14,700 的权重下降；其他情景也可能落在区间边缘，且全年均价未知，故只小幅下调。（此前：与页面三情景一致：基准情景概率 50%。2026-11-27 调为 0.45：LME 现货 11-26 为 11,965，低于区间下沿 12,800；COMEX 溢价消失、美国金属回流 LME，熊市情景的机制在无关税决定时已开始；铜页三情景同步调为 熊 0.40 / 基准 0.45 / 牛 0.15）",
+   "prob_state": "已确认",
    "outcome": "待验证",
    "brier": null,
    "since": "2026-10-22",
-   "ref": "",
+   "ref": "参考类：铜页三情景给出的 2027 年 LME 年均价分布（内部模型，非历史统计）：2027-01-01 原基准情景概率 30%（区间 12,800–14,700），熊市 20%（10,500–12,500），牛市 50%（15,000–18,000）；出处：本站铜页 cu/model.py 及白宫精铜关税公告 https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
    "ev": [
     {
      "d": "2026-11-27",
@@ -2733,6 +2755,12 @@
      "w": "削弱",
      "t": "白宫 2026-12-30（美东）事实清单：特朗普签署第 232 条款公告，2027-01-01 起对进口精炼铜及铜合金征 15% 关税，2028-01-01 起升至 30%；商务部未来数周将提议把更多铜衍生产品纳入征税范围。关税已宣布，基准情景原前提是 2027 年上半年仍无关税决定；价格路径转看牛市情景，但 LME 全年均价尚未可知，仅追加证据，概率不改。",
      "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    },
+    {
+     "d": "2027-01-01",
+     "w": "削弱",
+     "t": "0.45→0.40。同步铜页情景：精铜关税落地后，熊 / 原基准 / 牛改为 20% / 30% / 50%，原基准区间 12,800–14,700 的权重下降；其他情景也可能落在区间边缘，且全年均价未知，故只小幅下调。",
+     "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
     }
    ]
   },
@@ -2748,9 +2776,9 @@
    "falsify": "到期不成立即为错；验证来源：LME 月均价",
    "check": "LME 月均价",
    "due": "2028-01-15",
-   "prob": 0.55,
-   "reason": "Grasberg、Kamoa 和 TC 下半年都在回升，但价格季节性噪音大",
-   "prob_state": "初稿",
+   "prob": 0.5,
+   "reason": "2027-01-01 调整 0.55→0.50：同步铜页情景：牛市情景成为主情景（50%），该情景 2027 年下半年均价略高于上半年（16,500 对 16,250 美元/吨）；矿山恢复和美国库存外流仍可能让下半年回落，只小幅下调。（此前：Grasberg、Kamoa 和 TC 下半年都在回升，但价格季节性噪音大）",
+   "prob_state": "已确认",
    "outcome": "待验证",
    "brier": null,
    "since": "2026-10-22",
@@ -2760,6 +2788,12 @@
      "d": "2026-12-31",
      "w": "削弱",
      "t": "白宫 2026-12-30（美东）事实清单：特朗普签署第 232 条款公告，2027-01-01 起对进口精炼铜及铜合金征 15% 关税，2028-01-01 起升至 30%；商务部未来数周将提议把更多铜衍生产品纳入征税范围。已宣布 2028-01-01 税率升至 30%；【推断】加税前可能再吸引金属流向美国，削弱 2027 年下半年价格回落的判断，仅追加证据，概率不改。",
+     "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    },
+    {
+     "d": "2027-01-01",
+     "w": "削弱",
+     "t": "0.55→0.50。同步铜页情景：牛市情景成为主情景（50%），该情景 2027 年下半年均价略高于上半年（16,500 对 16,250 美元/吨）；矿山恢复和美国库存外流仍可能让下半年回落，只小幅下调。",
      "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
     }
    ]
@@ -3136,15 +3170,15 @@
    "book": "中国",
    "page": "hbm.html",
    "text": "FY2027 NDAA 最终文本含 AI Overwatch、MATCH、Chip Security 三项法案中的至少一项",
-   "status": "有效",
+   "status": "证伪",
    "falsify": "到期不成立即为错；验证来源：Congress.gov / 最终 NDAA 文本",
    "check": "Congress.gov / 最终 NDAA 文本",
    "due": "2026-12-31",
    "prob": 0.3,
    "reason": "12-18 下调 0.45→0.30：妥协文本已含 Chip Security 等芯片条款，但众院 12-10、12-16 两次程序性表决失败，年底前通过的可能性被认为很小；本预测到期日 12-31，若届时没有最终文本即不成立",
    "prob_state": "已确认",
-   "outcome": "待验证",
-   "brier": null,
+   "outcome": "未中",
+   "brier": 0.09,
    "ev": [
     {
      "d": "2026-11-20",
@@ -3163,11 +3197,22 @@
      "w": "削弱",
      "t": "参院 12-20 以 56–42 未过程序性表决（需五分之三），The Hill 称 NDAA 今年基本已死、参院年内无排期；截至 12-27 两院都没通过最终 FY2027 NDAA。三项芯片法案改由单独法案 S.6088 走完国会。12-31 到期若无最终 NDAA 文本即按未中打分；概率 0.30 保留不改（到期打分按到期前最后一版）。",
      "src": "https://ndaa.ai/fy27-ndaa"
+    },
+    {
+     "d": "2027-01-01",
+     "w": "触发证伪",
+     "t": "到期未中：GovInfo 官方国会记录显示，H.R. 11244 于 12-16 在众院未通过（205–216），H.R. 8800 自 9-14 起停在参院，S. 4784 于 12-20 未通过参院程序性表决；截至到期日均无最终 FY2027 NDAA。三项芯片条款改由单独法案 S.6088 推进，不算本预测的结果。概率保留 0.30 计分。",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml"
     }
    ],
    "since": "2026-11-20",
    "ref": "参考类：美国国会国防授权法案在两院分歧、程序性表决失败后仍于年底前完成最终文本的比例；基准率估约 30–45%；出处 Air & Space Forces、国会日程报道",
-   "pending_reason": "到期 0 天，尚无可核实的结果证据；按「Congress.gov / 最终 NDAA 文本」取数后写入 resolve"
+   "resolve": {
+    "outcome": "未中",
+    "d": "2027-01-01",
+    "t": "到期未中：GovInfo 官方国会记录显示，H.R. 11244 于 12-16 在众院未通过（205–216），H.R. 8800 自 9-14 起停在参院，S. 4784 于 12-20 未通过参院程序性表决；截至到期日均无最终 FY2027 NDAA。三项芯片条款改由单独法案 S.6088 推进，不算本预测的结果。概率保留 0.30 计分。",
+    "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml"
+   }
   },
   {
    "gid": "P067",
@@ -3192,10 +3237,16 @@
      "w": "支持",
      "t": "新预测入账。联邦公报 11-09 已将该规则暂停延至 2027-01-10。按时生效不是默认结果，故给 0.40。",
      "src": "https://www.federalregister.gov/documents/full_text/html/2026/11/09/2026-22793.html"
+    },
+    {
+     "d": "2027-01-01",
+     "w": "待核",
+     "t": "黄标清理：查了 12-18 以来美国联邦公报已发布文件（含 BIS 12-21 综合空间规则、12-22 实体清单）及当前公开待阅文件，也搜了 BIS affiliates 50% rule 延期消息，未找到再次延期；最新相关正式文件仍是 11-09 把暂停延至 2027-01-10。状态、概率 0.40 不改，1 月 10 日核对。",
+     "src": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed"
     }
    ],
    "since": "2026-11-20",
-   "ref": ""
+   "ref": "参考类：已暂停的美国出口管制规则在暂停到期时恢复或再次延期；关联方 50% 规则此前已从 2026-11-09 再延至 2027-01-10（已知 1 次延期，样本太小，不估统计基准率）；出处：美国联邦公报 2026-11-09，https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed"
   },
   {
    "gid": "P068",
@@ -3209,8 +3260,8 @@
    "falsify": "到期不成立即为错；验证来源：联邦公报 / 国会立法文本",
    "check": "联邦公报 / 国会立法文本",
    "due": "2027-06-30",
-   "prob": 0.55,
-   "reason": "2026-12-28 上调 0.40→0.55：S.6088 第 3 节（MATCH）要求对目标中国晶圆厂的设备维修实行许可、并禁止向其转移物项（含替换零部件），特朗普 12-27 表示不签也不否决、约 1 月 1 日自动成法。待正式成法及商务部细则确认口径后再判。",
+   "prob": 0.65,
+   "reason": "2027-01-01 调整 0.55→0.65：Nakachi Eckhardt & Jacobson 12-30：S.6088 要求 150 天内由 BIS 对目标工具实施全国范围管制，并要求维修须获许可；若 2027-01-01 成法，150 天期限约在 5-31，早于 6-30 到期日。Congress.gov 和 GovInfo 目前仍显示 12-21 提交总统（现在为美东 1-01 凌晨），不据此判命中。（此前：2026-12-28 上调 0.40→0.55：S.6088 第 3 节（MATCH）要求对目标中国晶圆厂的设备维修实行许可、并禁止向其转移物项（含替换零部件），特朗普 12-27 表示不签也不否决、约 1 月 1 日自动成法。待正式成法及商务部细则确认口径后再判。）",
    "prob_state": "已确认",
    "outcome": "待验证",
    "brier": null,
@@ -3232,10 +3283,16 @@
      "w": "支持",
      "t": "上调 0.40→0.55。S.6088 第 3 节即 MATCH 法案：要求商务部把对目标中国晶圆厂的设备维修（含修理、校准、软件更新、远程服务）纳入许可，并禁止向其出口或转移物项（可读作含替换零部件）；ASML 已警告可能难以履行在华维修义务（XenoSpectrum 12-23）。特朗普 12-27 表示不签也不否决、任其自动成法，白宫门基本打开。未直接判命中：须待约 1 月 1 日正式成法，并确认「立法指示商务部定规则」是否按本预测口径算作限制；若商务部细则在 6-30 前出台则确定命中。",
      "src": "https://xenospectrum.com/en/match-act-asml-parts-servicing-rules/"
+    },
+    {
+     "d": "2027-01-01",
+     "w": "支持",
+     "t": "0.55→0.65。Nakachi Eckhardt & Jacobson 12-30：S.6088 要求 150 天内由 BIS 对目标工具实施全国范围管制，并要求维修须获许可；若 2027-01-01 成法，150 天期限约在 5-31，早于 6-30 到期日。Congress.gov 和 GovInfo 目前仍显示 12-21 提交总统（现在为美东 1-01 凌晨），不据此判命中。",
+     "src": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature"
     }
    ],
    "since": "2026-11-20",
-   "ref": ""
+   "ref": "参考类：美国国会通过、总统已收到且总统公开表示不否决的法案最终成为法律，以及法律要求商务部限期制定限制措施；S.6088 众院 331–0 通过，本案接近确定会成法，但执行时间仍取决于 BIS；无历史统计样本，不另编基准率；出处：https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions"
   },
   {
    "gid": "P069",
@@ -3260,6 +3317,12 @@
      "w": "支持",
      "t": "新预测入账。商务部发言人已表示强烈不满并将视情况反制；要算命中，须是针对本次新规的具体措施，口头警告不够，故给 0.45。",
      "src": "http://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_c9c0beb01b8640d3ba9160b73d315716.html"
+    },
+    {
+     "d": "2027-01-01",
+     "w": "待核",
+     "t": "黄标清理：商务部 12-25 回应 S.6088，称中方必将坚决反制，但没有宣布具体措施；本预测要求明确针对 2026-11-19 BIS 新规的具体反制。已查商务部两篇答记者问及近期中国反制报道，未见符合口径的措施，概率 0.45 不改。",
+     "src": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html"
     }
    ],
    "since": "2026-11-20",
@@ -3499,13 +3562,19 @@
      "w": "削弱",
      "t": "12-08 沪深京融资余额 21,953.82 亿元，较前一交易日 +73.60 亿（两融 22,260.24 亿，+77.80 亿），结束此前两连降；浙商证券统计半导体、通信设备、元件三行业合计融资净买入 42.57 亿。单日回流，离证伪线（20 日增幅 ≥ +5%）仍远；且 12-09 成交缩至 1.42 万亿、约 20 日均量 0.90 倍（腾讯日线推算），未见放量加杠杆。状态与概率不改。",
      "src": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcpiaq5619160.shtml"
+    },
+    {
+     "d": "2027-01-01",
+     "w": "支持",
+     "t": "东方财富融资余额（与世界指标 Tushare 数据一致）：2026-10-20 至 12-30 的 20 日增幅最高为 12-24 的 +3.75%，12-30 为 −2.33%（21,510 亿元）。12-31 仅上交所公布沪市融资余额 11,249.75 亿元，较前一日减少 58.37 亿元；深市、北交所尚未公布，全日合计缺失。达到 +5% 需全日合计约 23,179 亿元，较 12-30 单日增加约 1,668 亿元，极不可能，但仍等全日数据后打分。",
+     "src": "https://data.eastmoney.com/rzrq/"
     }
    ],
    "since": "2026-11-20",
    "ref": "去杠杆后再加杠杆通常要几个月",
    "prob_state": "初稿",
    "horizon": "2026-12-31",
-   "pending_reason": "到期 0 天，尚无可核实的结果证据；按「融资余额 20 日增幅 ≥ +5%」取数后写入 resolve"
+   "pending_reason": "到期 1 天，尚无可核实的结果证据；按「融资余额 20 日增幅 ≥ +5%」取数后写入 resolve"
   },
   {
    "gid": "G45",
@@ -3902,6 +3971,38 @@
   ]
  },
  "update_log": [
+  {
+   "d": "2027-01-01",
+   "gid": "P068",
+   "status": "有效→有效",
+   "prob": "0.55→0.65",
+   "t": "Nakachi Eckhardt & Jacobson 12-30：S.6088 要求 150 天内由 BIS 对目标工具实施全国范围管制，并要求维修须获许可；若 2027-01-01 成法，150 天期限约在 5-31，早于 6-30 到期日。Congress.gov 和 GovInfo 目前仍显示 12-21 提交总统（现在为美东 1-01 凌晨），不据此判命中。",
+   "src": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature"
+  },
+  {
+   "d": "2027-01-01",
+   "gid": "P053",
+   "status": "有效→有效",
+   "prob": "0.55→0.5",
+   "t": "同步铜页情景：牛市情景成为主情景（50%），该情景 2027 年下半年均价略高于上半年（16,500 对 16,250 美元/吨）；矿山恢复和美国库存外流仍可能让下半年回落，只小幅下调。",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  },
+  {
+   "d": "2027-01-01",
+   "gid": "P052",
+   "status": "有效→有效",
+   "prob": "0.45→0.4",
+   "t": "同步铜页情景：精铜关税落地后，熊 / 原基准 / 牛改为 20% / 30% / 50%，原基准区间 12,800–14,700 的权重下降；其他情景也可能落在区间边缘，且全年均价未知，故只小幅下调。",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  },
+  {
+   "d": "2027-01-01",
+   "gid": "P066",
+   "status": "有效→证伪",
+   "prob": "0.3→0.3",
+   "t": "到期未中：GovInfo 官方国会记录显示，H.R. 11244 于 12-16 在众院未通过（205–216），H.R. 8800 自 9-14 起停在参院，S. 4784 于 12-20 未通过参院程序性表决；截至到期日均无最终 FY2027 NDAA。三项芯片条款改由单独法案 S.6088 推进，不算本预测的结果。概率保留 0.30 计分。",
+   "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml"
+  },
   {
    "d": "2027-01-01",
    "gid": "G03",

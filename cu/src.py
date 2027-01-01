@@ -76,6 +76,8 @@ SRC = [
  ('lmei', 'LME Insight 2026-11-12：COMEX 对 LME 溢价 8 月超 700 美元，11 月初短暂转为贴水，11-09 回到约 +80；新到美国的铜更多进 LME 仓库', 'https://www.lmeinsight.com/copper-is-getting-cheaper-so-why-is-china-paying-record-premiums-to-secure-it/'),
  ('nvx', 'Novaex 2026-11-27 周报（引 Fastmarkets、BMO、CRU）：洋山溢价上周纪录 500 美元后回到 450；BMO 估 3–10 万吨美国阴极铜订往中国；LME 三月 11-25 为 11,758', 'https://novaex.ai/blog/base-metals-weekly-summary-27-november-2026-copper-aluminium-zinc-and-nickel-against-your-book/'),
  ('tc27', 'Mining Weekly 2026-11-24（彭博）：2027 铜精矿长单未谈成，Antofagasta 报约 −200 美元/吨，铜陵口头约 −80，部分中国冶炼厂现金盈亏平衡约 −90；CRU 预计 −50 至 −100；硫酸价格回落', 'https://www.miningweekly.com/article/copper-smelters-face-worsening-squeeze-as-negotiations-stall-2026-11-24'),
+ ('wh27', '白宫 2026-12-30 事实清单：Section 232 精炼铜及铜合金 2027-01-01 起征 15%，2028-01-01 起 30%；商务部将提议扩大铜衍生产品范围', 'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/'),
+ ('ht27', '华泰期货 2026-12-31（新浪财经）：沪铜主力 12-31 涨停 99,700 元/吨；COMEX−LME 现货约 +395 美元/吨；认为关税后新增进口美国无利可图，美国库存转为沉淀库存', 'https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfyxmq1022671.shtml'),
 ]
 ID = {k: i + 1 for i, (k, _, _) in enumerate(SRC)}
 assert len(ID) == len(SRC), '来源 key 重复'

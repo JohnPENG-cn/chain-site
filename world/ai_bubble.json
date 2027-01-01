@@ -1,6 +1,6 @@
 {
- "date": "20261231",
- "generated": "2026-12-31 12:17",
+ "date": "20270101",
+ "generated": "2027-01-01 09:26",
  "errors": [],
  "cases": [
   {
@@ -3412,9 +3412,9 @@
    "name": "费城半导体（美股）",
    "high": 14634.72,
    "high_date": "2026-06-22",
-   "cur": 9491.35,
-   "obs": "2026-12-30",
-   "ratio": 64.9,
+   "cur": 9339.92,
+   "obs": "2026-12-31",
+   "ratio": 63.8,
    "maxdd": -42.5,
    "low_date": "2026-11-20",
    "state": "一顶后反弹",
@@ -4254,7 +4254,7 @@
     ],
     [
      "2027-01-01",
-     64.9
+     63.8
     ]
    ]
   }
@@ -4802,15 +4802,15 @@
   },
   "key_cds": {
    "name": "关键名字 CDS（AI融资链）",
-   "vtxt": "CoreWeave 5年CDS 约1,297bp",
+   "vtxt": "CoreWeave 5年CDS 约1,104bp",
    "status": "red",
-   "obs": "2026-12-16"
+   "obs": "2026-12-22"
   },
   "hy_oas": {
    "name": "美国高收益债利差 HY OAS",
-   "vtxt": "351bp",
+   "vtxt": "356bp",
    "status": "green",
-   "obs": "2026-12-29"
+   "obs": "2026-12-30"
   },
   "dram_spot": {
    "name": "DRAM 现货 DDR5 16Gb",
@@ -4841,12 +4841,12 @@
    "id": "sox",
    "name": "美股半导体（SOX）：离前高多远",
    "light": "amber",
-   "val": "65%（2023 年以来最大回撤 -42%）",
+   "val": "64%（2023 年以来最大回撤 -42%）",
    "rule": "同上。",
    "why": "海外龙头是 A 股 AI 硬件的需求源头，先看它有没有走出 M 顶。",
    "src": "Yahoo Finance ^SOX",
    "freq": "每个交易日",
-   "obs": "2026-12-30"
+   "obs": "2026-12-31"
   },
   {
    "id": "react",
@@ -4940,24 +4940,24 @@
    "id": "key_cds",
    "name": "AI 借钱的人：CoreWeave 违约保险价",
    "light": "red",
-   "val": "CoreWeave 5年CDS 约1,297bp",
+   "val": "CoreWeave 5年CDS 约1,104bp",
    "rule": "沿用世界看板同一张卡片的阈值。",
    "why": "借钱买 GPU 的公司最先感到资金紧。",
    "src": "世界看板",
    "freq": "同世界看板",
-   "obs": "2026-12-16",
+   "obs": "2026-12-22",
    "reuse": true
   },
   {
    "id": "hy_oas",
    "name": "垃圾债利差",
    "light": "green",
-   "val": "351bp",
+   "val": "356bp",
    "rule": "沿用世界看板同一张卡片的阈值。",
    "why": "整个信用市场的风向。",
    "src": "世界看板",
    "freq": "同世界看板",
-   "obs": "2026-12-29",
+   "obs": "2026-12-30",
    "reuse": true
   },
   {

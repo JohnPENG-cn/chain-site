@@ -9,7 +9,7 @@ from datetime import date,timedelta
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));P=lambda *a:os.path.join(R,*a)
 C=json.load(open(P('hbm','content.json')))
 M={k:v for k,v in C.items() if k!='x'};X=C['x']
-M['updated']='2026-10-15'
+M['updated']='2027-01-01'
 # ---------- 需求：与 CoWoS 页共用 KGI 出货表（出货 × 每封装 HBM 容量），源55/56
 VN={'英伟达':'英伟达','谷歌TPU':'谷歌TPU','AWS':'AWS','AMD':'AMD'}
 cw=json.load(open(P('cowos_data','model_out.json')))
